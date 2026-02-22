@@ -1,0 +1,9 @@
+[package]
+name = "rust_tidal_client"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+dotenvy = "0.15.7"
+tidalrs = "0.4.1"
+tokio = { version = "1.49.0", features = ["full"] }
